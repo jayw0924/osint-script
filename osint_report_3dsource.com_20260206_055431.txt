@@ -1,0 +1,87 @@
+OSINT Reconnaissance Report
+Target: 3dsource.com
+Date: 2026-02-06 05:54:31
+============================================================
+
+{
+  "domain": "3dsource.com",
+  "timestamp": "2026-02-06T05:54:18.557216",
+  "whois": {
+    "domain_name": [
+      "3DSOURCE.COM",
+      "3dsource.com"
+    ],
+    "registrar": "Wild West Domains, LLC",
+    "whois_server": "whois.wildwestdomains.com",
+    "referral_url": null,
+    "updated_date": [
+      "2024-07-06 09:38:18",
+      "2021-09-20 12:20:50"
+    ],
+    "creation_date": [
+      "2000-09-26 10:55:33",
+      "2000-09-26 05:55:33"
+    ],
+    "expiration_date": [
+      "2026-09-26 10:55:33",
+      "2026-09-26 05:55:33"
+    ],
+    "name_servers": [
+      "NS1.DREAMSOFT.US",
+      "NS2.DREAMSOFT.US",
+      "NS3.DREAMSOFT.US"
+    ],
+    "status": [
+      "clientDeleteProhibited https://icann.org/epp#clientDeleteProhibited",
+      "clientRenewProhibited https://icann.org/epp#clientRenewProhibited",
+      "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+      "clientUpdateProhibited https://icann.org/epp#clientUpdateProhibited"
+    ],
+    "emails": "abuse@wildwestdomains.com",
+    "dnssec": "unsigned",
+    "name": "Registration Private",
+    "org": "Domains By Proxy, LLC",
+    "address": [
+      "DomainsByProxy.com",
+      "100 S. Mill Ave, Suite 1600"
+    ],
+    "city": "Tempe",
+    "state": "Arizona",
+    "registrant_postal_code": "85281",
+    "country": "US"
+  },
+  "dns": {
+    "A": [
+      "67.227.254.129"
+    ],
+    "MX": [
+      "0 3dsource-com.mail.protection.outlook.com."
+    ],
+    "NS": [
+      "ns2.dreamsoft.us.",
+      "ns3.dreamsoft.us.",
+      "ns1.dreamsoft.us."
+    ],
+    "TXT": [
+      "\"MS=ms72750897\"",
+      "\"v=spf1 include:spf.protection.outlook.com include:45353374.spf10.hubspotemail.net +ip4:64.91.231.58 +ip4:67.227.254.129 +ip4:64.91.227.207 +ip4:64.91.231.40 -all\"",
+      "\"google-site-verification=XkAP7L7MtBTwsBZqD7HagcVXy2pPXggNRn1TdLBRiJ8\""
+    ],
+    "SOA": [
+      "ns1.dreamsoft.us. dethmond.dreamsoft.us. 2026012304 1800 7200 3600000 1800"
+    ]
+  },
+  "subdomains": [
+    "www.3dsource.com",
+    "ftp.3dsource.com",
+    "dev.3dsource.com"
+  ],
+  "ports": [
+    "21/FTP",
+    "22/SSH",
+    "25/SMTP",
+    "53/DNS",
+    "80/HTTP",
+    "443/HTTPS"
+  ]
+}
