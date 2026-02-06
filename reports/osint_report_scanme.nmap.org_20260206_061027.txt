@@ -1,0 +1,54 @@
+OSINT Reconnaissance Report
+Target: scanme.nmap.org
+Date: 2026-02-06 06:10:27
+============================================================
+
+{
+  "domain": "scanme.nmap.org",
+  "timestamp": "2026-02-06T06:10:04.578110",
+  "whois": {
+    "domain_name": [
+      "nmap.org",
+      "NMAP.ORG"
+    ],
+    "registrar": "DYNADOT LLC",
+    "whois_server": "whois.dynadot.com",
+    "referral_url": null,
+    "updated_date": [
+      "2023-08-31 05:05:15",
+      "2023-08-26 05:16:38"
+    ],
+    "creation_date": "1999-01-18 05:00:00",
+    "expiration_date": "2029-01-18 05:00:00",
+    "name_servers": [
+      "ns1.linode.com",
+      "ns2.linode.com",
+      "ns3.linode.com",
+      "ns4.linode.com",
+      "ns5.linode.com"
+    ],
+    "status": "clientTransferProhibited https://icann.org/epp#clientTransferProhibited",
+    "emails": "abuse@dynadot.com",
+    "dnssec": "unsigned",
+    "name": "REDACTED FOR PRIVACY",
+    "org": "Super Privacy Service LTD c/o Dynadot",
+    "address": "PO Box 701",
+    "city": "San Mateo",
+    "state": "California",
+    "registrant_postal_code": "94401",
+    "country": "US"
+  },
+  "dns": {
+    "A": [
+      "45.33.32.156"
+    ],
+    "AAAA": [
+      "2600:3c01::f03c:91ff:fe18:bb2f"
+    ]
+  },
+  "subdomains": [],
+  "ports": [
+    "22/SSH",
+    "80/HTTP"
+  ]
+}
